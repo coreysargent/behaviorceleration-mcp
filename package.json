@@ -2,9 +2,33 @@
   "name": "behaviorceleration-mcp",
   "version": "0.1.0",
   "description": "MCP server for BehaviorCeleration: order programmed-instruction study apps from an agent over JSON.",
+  "license": "MIT",
   "type": "module",
   "bin": { "behaviorceleration-mcp": "dist/index.js" },
   "main": "dist/index.js",
+  "files": [
+    "dist/index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "behavior-celeration",
+    "aba",
+    "education",
+    "ai-agents",
+    "study-app"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coreysargent/behaviorceleration-mcp.git"
+  },
+  "homepage": "https://github.com/coreysargent/behaviorceleration-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/coreysargent/behaviorceleration-mcp/issues"
+  },
+  "engines": { "node": ">=18" },
   "scripts": {
     "build": "bun build src/index.ts --target=node --outfile=dist/index.js",
     "typecheck": "bun check"
