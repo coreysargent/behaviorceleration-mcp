@@ -1,0 +1,19 @@
+{
+  "name": "behaviorceleration-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for BehaviorCeleration: order programmed-instruction study apps from an agent over JSON.",
+  "type": "module",
+  "bin": { "behaviorceleration-mcp": "dist/index.js" },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "bun build src/index.ts --target=node --outfile=dist/index.js",
+    "typecheck": "bun check"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0"
+  }
+}
