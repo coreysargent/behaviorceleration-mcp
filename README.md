@@ -28,13 +28,24 @@ Nothing is charged until a Stripe `pay_url` is paid.
 ## Install
 
 ```bash
-# from this repo
+# straight from npm
+npx behaviorceleration-mcp
+
+# or install globally
+npm install -g behaviorceleration-mcp
+```
+
+From this repo:
+
+```bash
 bun install
 bun run build        # → dist/index.js
 
 # or run straight from source
 bun src/index.ts
 ```
+
+Listed in the official MCP registry as `io.github.coreysargent/behaviorceleration-mcp`.
 
 ### Add to an MCP client
 
