@@ -1,7 +1,7 @@
 {
   "name": "behaviorceleration-mcp",
   "mcpName": "io.github.coreysargent/behaviorceleration-mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "MCP server for BehaviorCeleration: order programmed-instruction study apps from an agent over JSON.",
   "license": "MIT",
   "type": "module",
