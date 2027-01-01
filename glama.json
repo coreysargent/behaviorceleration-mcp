@@ -1,0 +1,12 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": ["coreysargent"],
+  "keywords": [
+    "behavior-celeration",
+    "aba",
+    "education",
+    "study-app",
+    "programmed-instruction",
+    "agent-commerce"
+  ]
+}
