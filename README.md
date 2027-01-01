@@ -125,3 +125,11 @@ node scripts/smoke-test.mjs        # stdio smoke test (tools/list + spec call)
 ## License
 
 MIT
+
+---
+
+**If this was useful: [⭐ star behaviorceleration-mcp](https://github.com/coreysargent/behaviorceleration-mcp/stargazers)** — a star is what gets an MCP server seen.
+
+Free sibling project: **[Says Who?](https://criticalthinking.behaviorceleration.com)** — a whole course in critical thinking (909 cards, fading prompts, one-minute sprints, a celeration chart), open source at [coreysargent/says-who](https://github.com/coreysargent/says-who). [⭐ star it too](https://github.com/coreysargent/says-who/stargazers).
+
+*a green miyagi manifestation orchestrated by [Alma](https://alma.now/)*
