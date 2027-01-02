@@ -1,32 +1,32 @@
 {
-  "title": "Reinforcement and punishment in 10 minutes",
+  "title": "Compound interest in 10 minutes",
   "units": [
     {
-      "title": "What changes behavior",
+      "title": "How money grows",
       "cards": [
-        { "id": "r-pos", "ask": "A consequence is added after a behavior, and the behavior happens more often afterward. What is this called?", "answer": "Positive reinforcement", "choices": ["Positive reinforcement", "Negative reinforcement", "Positive punishment", "Extinction"] },
-        { "id": "r-neg", "ask": "Something unpleasant is taken away after a behavior, and the behavior happens more often afterward. What is this called?", "answer": "Negative reinforcement", "choices": ["Positive reinforcement", "Negative reinforcement", "Negative punishment", "Extinction"] },
-        { "id": "p-pos", "ask": "Something is added after a behavior, and the behavior happens less often afterward. What is this called?", "answer": "Positive punishment", "choices": ["Positive punishment", "Negative punishment", "Negative reinforcement", "Shaping"] },
-        { "id": "p-neg", "ask": "Something the person likes is taken away after a behavior, and the behavior happens less often afterward. What is this called?", "answer": "Negative punishment", "choices": ["Positive punishment", "Negative punishment", "Negative reinforcement", "Extinction"] },
-        { "id": "ext", "ask": "A behavior that used to be reinforced no longer gets reinforced, and it fades out. What is this called?", "answer": "Extinction", "choices": ["Extinction", "Negative punishment", "Fading", "Satiation"] },
-        { "id": "pos-word", "ask": "In behavior science, what does \"positive\" mean?", "answer": "Something is added", "choices": ["Something is added", "Something good happens", "The behavior increases", "The person is happy"] },
-        { "id": "neg-word", "ask": "In behavior science, what does \"negative\" mean?", "answer": "Something is taken away", "choices": ["Something is taken away", "Something bad happens", "The behavior decreases", "The person is upset"] }
+        { "id": "principal", "ask": "You open a savings account with $500. What is that starting amount called?", "answer": "The principal", "choices": ["The principal", "The interest", "The rate", "The balance due"] },
+        { "id": "interest", "ask": "The bank pays you $20 for keeping your money there. What is the $20 called?", "answer": "Interest", "choices": ["Interest", "Principal", "A deposit", "A fee"] },
+        { "id": "simple", "ask": "Interest is paid only on the money you first put in. Which kind is it?", "answer": "Simple interest", "choices": ["Simple interest", "Compound interest", "Variable interest", "Overdraft interest"] },
+        { "id": "compound", "ask": "Interest is paid on your first deposit and on the interest already earned. Which kind is it?", "answer": "Compound interest", "choices": ["Simple interest", "Compound interest", "Flat interest", "Late interest"] },
+        { "id": "year-one", "ask": "You put in $100 at 10% a year, compounded yearly. How much do you have after 1 year?", "answer": "$110", "choices": ["$101", "$110", "$120", "$200"] },
+        { "id": "year-two", "ask": "That $110 stays in at 10% for a second year. How much do you have now?", "answer": "$121", "choices": ["$120", "$121", "$130", "$111"] },
+        { "id": "extra", "ask": "Simple interest would give $120 after those 2 years. Where does the extra $1 come from?", "answer": "Interest earned on the first year's interest", "choices": ["Interest earned on the first year's interest", "A bonus from the bank", "A higher rate in year 2", "A second deposit"] }
       ]
     },
     {
-      "title": "Measuring learning",
+      "title": "Time and debt",
       "cards": [
-        { "id": "freq", "ask": "Precision Teaching measures performance mainly as what?", "answer": "Count per minute", "choices": ["Count per minute", "Percent correct", "Letter grades", "Minutes studied"] },
-        { "id": "celer", "ask": "What does celeration describe?", "answer": "How fast the count per minute changes over time", "choices": ["How fast the count per minute changes over time", "The top speed a learner reaches", "How many errors a learner makes", "How long a session lasts"] },
-        { "id": "chart", "ask": "What kind of scale does a standard celeration chart use for count per minute?", "answer": "A logarithmic (multiply) scale", "choices": ["A logarithmic (multiply) scale", "A straight (add) scale", "A percent scale", "A letter-grade scale"] },
-        { "id": "timing", "ask": "Why time short practice sprints instead of only checking accuracy?", "answer": "Fluent skills are both accurate and fast", "choices": ["Fluent skills are both accurate and fast", "Timing makes practice harder to grade", "Accuracy doesn't matter", "Sprints replace all other practice"] }
+        { "id": "rule72", "ask": "The rule of 72 estimates how long money takes to double. What do you divide 72 by?", "answer": "The yearly interest rate", "choices": ["The yearly interest rate", "The starting amount", "The number of deposits", "Your age"] },
+        { "id": "double", "ask": "At 6% a year, about how long does money take to double?", "answer": "12 years", "choices": ["6 years", "12 years", "36 years", "72 years"] },
+        { "id": "early", "ask": "Two people save the same amount at the same rate. Who ends up with more?", "answer": "The one who started earlier", "choices": ["The one who started earlier", "The one who started later", "They end up equal", "The one who checks more often"] },
+        { "id": "debt", "ask": "You leave a credit card balance unpaid. Who does compounding work for?", "answer": "The card company", "choices": ["The card company", "You", "Nobody", "Both of you equally"] }
       ]
     }
   ],
   "exam": [
-    { "id": "q1", "text": "A child gets a sticker each time they put toys away, and they start putting toys away more. Which is it?", "answer": "Positive reinforcement", "choices": ["Positive reinforcement", "Negative reinforcement", "Positive punishment", "Negative punishment"] },
-    { "id": "q2", "text": "A driver buckles up and the beeping stops. Over time they buckle up sooner. Which is it?", "answer": "Negative reinforcement", "choices": ["Positive reinforcement", "Negative reinforcement", "Positive punishment", "Extinction"] },
-    { "id": "q3", "text": "A teen loses phone time after breaking curfew, and breaks curfew less. Which is it?", "answer": "Negative punishment", "choices": ["Negative reinforcement", "Negative punishment", "Positive punishment", "Extinction"] },
-    { "id": "q4", "text": "A learner goes from 10 to 20 correct per minute in a week. On a celeration chart, this is a change of about:", "answer": "x2 per week", "choices": ["x2 per week", "+2 per week", "x10 per week", "No change"] }
+    { "id": "q1", "text": "You put $200 in at 10% a year, compounded yearly. How much is there after 2 years?", "answer": "$242", "choices": ["$220", "$240", "$242", "$400"] },
+    { "id": "q2", "text": "At 8% a year, about how many years does it take money to double?", "answer": "9", "choices": ["8", "9", "16", "72"] },
+    { "id": "q3", "text": "An account pays the same $5 every year, no matter how long the money stays in. Which kind of interest is it?", "answer": "Simple interest", "choices": ["Simple interest", "Compound interest", "Penalty interest", "No interest"] },
+    { "id": "q4", "text": "Why does compound growth speed up over time?", "answer": "Each year's interest is figured on a bigger balance", "choices": ["Each year's interest is figured on a bigger balance", "The rate goes up every year", "Banks reward older accounts", "You have to add money every year"] }
   ]
 }

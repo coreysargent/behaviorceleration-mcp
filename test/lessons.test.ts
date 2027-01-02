@@ -38,8 +38,8 @@ describe("lesson validation", () => {
   test("answer must be one of the choices", () => expect(bad((l) => (l.units[0].cards[0].answer = "Nope"))).toThrow(/answer must be exactly one/));
   test("choices must be unique", () => expect(bad((l) => (l.exam[0].choices = ["A", "a", "B"]))).toThrow(/unique/));
   test("2 to 6 choices", () => {
-    expect(bad((l) => (l.exam[0].choices = ["Positive reinforcement"]))).toThrow();
-    expect(bad((l) => (l.exam[0].choices = ["Positive reinforcement", "b", "c", "d", "e", "f", "g"]))).toThrow();
+    expect(bad((l) => (l.exam[0].choices = ["$242"]))).toThrow();
+    expect(bad((l) => (l.exam[0].choices = ["$242", "b", "c", "d", "e", "f", "g"]))).toThrow();
   });
   test("ids unique across cards and exam", () => expect(bad((l) => (l.exam[0].id = "r-pos"))).toThrow(/already used/));
   test("strings up to 600 characters", () => expect(bad((l) => (l.title = "x".repeat(601)))).toThrow());
