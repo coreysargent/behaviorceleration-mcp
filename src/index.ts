@@ -14,6 +14,7 @@ import { randomUUID } from "node:crypto";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { z } from "zod";
+import { registerLessonTools } from "./lessons/tools.js";
 
 const BASE = process.env.BEHAVIORCELERATION_BASE_URL ?? "https://behaviorceleration.com";
 const SPEC_URL = `${BASE}/agent-spec.json`;
@@ -69,7 +70,7 @@ function orderFields(args: {
 
 const server = new McpServer({
   name: "behaviorceleration",
-  version: "0.1.0",
+  version: "0.2.0",
 });
 
 // ── spec ────────────────────────────────────────────────────────────────────
@@ -215,6 +216,9 @@ server.registerTool(
     return textResult({ http_status: status, ...json });
   },
 );
+
+// ── teach my human: create_lesson, lesson_results, next_lesson ─────────────
+registerLessonTools(server);
 
 // ── go ──────────────────────────────────────────────────────────────────────
 async function main() {

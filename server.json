@@ -2,17 +2,17 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.coreysargent/behaviorceleration-mcp",
   "title": "BehaviorCeleration",
-  "description": "Order programmed-instruction study apps from an agent: spec, order, status, pay, app, download.",
+  "description": "Teach your human: turn any explanation into a playable lesson. Or order a full custom course.",
   "repository": {
     "url": "https://github.com/coreysargent/behaviorceleration-mcp",
     "source": "github"
   },
-  "version": "0.1.4",
+  "version": "0.2.0",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "behaviorceleration-mcp",
-      "version": "0.1.4",
+      "version": "0.2.0",
       "transport": {
         "type": "stdio"
       }

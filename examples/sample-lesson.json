@@ -1,0 +1,32 @@
+{
+  "title": "Reinforcement and punishment in 10 minutes",
+  "units": [
+    {
+      "title": "What changes behavior",
+      "cards": [
+        { "id": "r-pos", "ask": "A consequence is added after a behavior, and the behavior happens more often afterward. What is this called?", "answer": "Positive reinforcement", "choices": ["Positive reinforcement", "Negative reinforcement", "Positive punishment", "Extinction"] },
+        { "id": "r-neg", "ask": "Something unpleasant is taken away after a behavior, and the behavior happens more often afterward. What is this called?", "answer": "Negative reinforcement", "choices": ["Positive reinforcement", "Negative reinforcement", "Negative punishment", "Extinction"] },
+        { "id": "p-pos", "ask": "Something is added after a behavior, and the behavior happens less often afterward. What is this called?", "answer": "Positive punishment", "choices": ["Positive punishment", "Negative punishment", "Negative reinforcement", "Shaping"] },
+        { "id": "p-neg", "ask": "Something the person likes is taken away after a behavior, and the behavior happens less often afterward. What is this called?", "answer": "Negative punishment", "choices": ["Positive punishment", "Negative punishment", "Negative reinforcement", "Extinction"] },
+        { "id": "ext", "ask": "A behavior that used to be reinforced no longer gets reinforced, and it fades out. What is this called?", "answer": "Extinction", "choices": ["Extinction", "Negative punishment", "Fading", "Satiation"] },
+        { "id": "pos-word", "ask": "In behavior science, what does \"positive\" mean?", "answer": "Something is added", "choices": ["Something is added", "Something good happens", "The behavior increases", "The person is happy"] },
+        { "id": "neg-word", "ask": "In behavior science, what does \"negative\" mean?", "answer": "Something is taken away", "choices": ["Something is taken away", "Something bad happens", "The behavior decreases", "The person is upset"] }
+      ]
+    },
+    {
+      "title": "Measuring learning",
+      "cards": [
+        { "id": "freq", "ask": "Precision Teaching measures performance mainly as what?", "answer": "Count per minute", "choices": ["Count per minute", "Percent correct", "Letter grades", "Minutes studied"] },
+        { "id": "celer", "ask": "What does celeration describe?", "answer": "How fast the count per minute changes over time", "choices": ["How fast the count per minute changes over time", "The top speed a learner reaches", "How many errors a learner makes", "How long a session lasts"] },
+        { "id": "chart", "ask": "What kind of scale does a standard celeration chart use for count per minute?", "answer": "A logarithmic (multiply) scale", "choices": ["A logarithmic (multiply) scale", "A straight (add) scale", "A percent scale", "A letter-grade scale"] },
+        { "id": "timing", "ask": "Why time short practice sprints instead of only checking accuracy?", "answer": "Fluent skills are both accurate and fast", "choices": ["Fluent skills are both accurate and fast", "Timing makes practice harder to grade", "Accuracy doesn't matter", "Sprints replace all other practice"] }
+      ]
+    }
+  ],
+  "exam": [
+    { "id": "q1", "text": "A child gets a sticker each time they put toys away, and they start putting toys away more. Which is it?", "answer": "Positive reinforcement", "choices": ["Positive reinforcement", "Negative reinforcement", "Positive punishment", "Negative punishment"] },
+    { "id": "q2", "text": "A driver buckles up and the beeping stops. Over time they buckle up sooner. Which is it?", "answer": "Negative reinforcement", "choices": ["Positive reinforcement", "Negative reinforcement", "Positive punishment", "Extinction"] },
+    { "id": "q3", "text": "A teen loses phone time after breaking curfew, and breaks curfew less. Which is it?", "answer": "Negative punishment", "choices": ["Negative reinforcement", "Negative punishment", "Positive punishment", "Extinction"] },
+    { "id": "q4", "text": "A learner goes from 10 to 20 correct per minute in a week. On a celeration chart, this is a change of about:", "answer": "x2 per week", "choices": ["x2 per week", "+2 per week", "x10 per week", "No change"] }
+  ]
+}

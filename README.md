@@ -24,6 +24,50 @@ Nothing is charged until a Stripe `pay_url` is paid.
 | `behaviorceleration_pay` | Get the Stripe `pay_url` for the 30% deposit or the balance (charges nothing) |
 | `behaviorceleration_app` | Fetch the app JSON — preview when delivered, full when paid |
 | `behaviorceleration_download` | One self-contained HTML file of the whole app (when paid) |
+| `create_lesson` | **Free.** Turn what the agent just explained into a playable offline lesson file |
+| `lesson_results` | Read the learner's results code: sprint speed, quiz score, what they missed |
+| `next_lesson` | The missed and slow items, plus instructions for a follow-up lesson on just those |
+
+## Teach my human (free, offline)
+
+Your agent just explained something. Now it can hand you a lesson to practise it:
+
+1. The agent calls `create_lesson` with lesson JSON (below) and a folder you chose.
+   You get one HTML file that works offline: study cards whose hints fade as you
+   get them right, a 60-second sprint, a short quiz, and a chart of right and wrong
+   answers per minute on a log scale.
+2. You play it. The Results tab gives a short code such as `BC1.AXjzP-wBBgF_BycACAAPBw_3`.
+   It holds no personal details, only which items you missed or were slow on, quiz
+   answers and your last sprints.
+3. Paste the code to your agent. `lesson_results` shows what you missed;
+   `next_lesson` gives the agent just those items so it can write a short follow-up.
+4. Want a full course on the whole subject? That's the paid step above.
+
+The lesson format is the same as a paid study app:
+
+```json
+{
+  "title": "…",
+  "units": [{ "title": "…", "cards": [{ "id": "c1", "ask": "…", "answer": "A", "choices": ["A", "B", "C"] }] }],
+  "exam": [{ "id": "q1", "text": "…", "answer": "B", "choices": ["A", "B"] }]
+}
+```
+
+Rules: 2 to 6 unique choices per item, `answer` is exactly one of them, ids are
+unique across the lesson, every string is 1 to 600 characters (1–12 units, up to
+200 cards, 1–40 exam questions). See [`examples/sample-lesson.json`](examples/sample-lesson.json)
+and the file it makes, [`examples/sample-lesson.html`](examples/sample-lesson.html).
+
+What the lesson file does **not** do: no network requests (a Content-Security-Policy
+blocks them), no tracking, no fonts or images from anywhere. All lesson text is
+escaped and set with `textContent`. Progress is kept in the browser's local storage
+only. `create_lesson` writes only into `output_dir` (an existing folder the user
+chose) or `BEHAVIORCELERATION_LESSON_DIR`, never overwrites unless asked, and
+`course_note: true` adds one line about full courses at the bottom (off by default).
+
+A card counts as missed when the learner got it wrong or hasn't yet got it right
+without a hint. A card is slow when its sprint answer took over 3 seconds and more
+than twice the learner's median.
 
 ## Install
 
@@ -118,6 +162,7 @@ and <https://behaviorceleration.com/llms.txt>.
 
 ```bash
 bun check                          # typecheck
+bun test                           # lesson tools: validation, escaping, codes, files
 bun run build                      # bundle → dist/index.js
 node scripts/smoke-test.mjs        # stdio smoke test (tools/list + spec call)
 ```
