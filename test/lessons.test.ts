@@ -41,7 +41,7 @@ describe("lesson validation", () => {
     expect(bad((l) => (l.exam[0].choices = ["$242"]))).toThrow();
     expect(bad((l) => (l.exam[0].choices = ["$242", "b", "c", "d", "e", "f", "g"]))).toThrow();
   });
-  test("ids unique across cards and exam", () => expect(bad((l) => (l.exam[0].id = "r-pos"))).toThrow(/already used/));
+  test("ids unique across cards and exam", () => expect(bad((l) => (l.exam[0].id = "principal"))).toThrow(/already used/));
   test("strings up to 600 characters", () => expect(bad((l) => (l.title = "x".repeat(601)))).toThrow());
   test("unknown top-level keys are refused", () => expect(bad((l) => (l.extra = 1))).toThrow());
 });
@@ -110,8 +110,8 @@ describe("results codes", () => {
     expect(r.sprints).toEqual(state.sprints);
     expect(r.cardsMissed).toEqual(state.cardsMissed);
     const s = summarize(lesson, r);
-    expect(s.missed_cards.map((c) => c.id)).toEqual(["r-neg", "chart"]);
-    expect(s.slow_cards.map((c) => c.id)).toEqual(["ext"]);
+    expect(s.missed_cards.map((c) => c.id)).toEqual(["interest", "early"]);
+    expect(s.slow_cards.map((c) => c.id)).toEqual(["year-one"]);
     expect(s.missed_exam.map((q) => q.id)).toEqual(["q4"]);
     expect(s.exam.score_pct).toBe(75);
     expect(s.sprints.celeration).toMatch(/^x2\.63/);
@@ -176,9 +176,9 @@ describe("tools", () => {
       examCorrect: Array(M).fill(true),
     });
     const res = lessonResults({ code, lesson_file: file });
-    expect(res.missed_cards[0].id).toBe("r-pos");
+    expect(res.missed_cards[0].id).toBe("principal");
     const next = nextLesson({ code, lesson_file: file });
-    expect(next.focus.map((f: any) => f.id)).toEqual(["r-pos"]);
+    expect(next.focus.map((f: any) => f.id)).toEqual(["principal"]);
     expect(next.instructions.join(" ")).toContain("create_lesson");
     const notLesson = path.join(dir, "other.html");
     writeFileSync(notLesson, "<html><script id=\"lesson-data\" type=\"application/json\">{}</script></html>");
